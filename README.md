@@ -1,5 +1,11 @@
 # CNML · 智能体大模型综合排行榜
 
+**智能体模型榜单 · Agent leaderboard**
+
+Windows 在仓库根目录运行 [`tools/start.cmd`](tools/start.cmd)，用 Python 启动 http://127.0.0.1:8000 ，按 Ctrl+C 停止。
+
+从 [`index.html`](index.html) 开始。检查榜单排序、来源与更新时间。视频渲染依赖独立维护。 [协作与版本规范](AGENTS.md)
+
 面向中文社区的极简智能体（Agent）大模型综合指数榜单，纯静态零外部 CDN 依赖，并附带基于 **Remotion** 构建的 `DeepSeek-V4.1-Flash-1214` 宣发动画源码与成片。
 
 - **在线预览（国内直连）**：[魔搭 ModelScope 创空间](https://www.modelscope.cn/studios/KBber0/CNML)（[全屏模式](https://www.modelscope.cn/studios/KBber0/CNML?mode=full)）
