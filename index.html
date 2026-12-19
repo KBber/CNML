@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CNML · 智能体大模型综合排行榜</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/cnml-logo.svg">
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-seal" src="./assets/cnml-logo.svg" alt="CNML 中国印章标志" width="34" height="34">
+        <div>
+          <div class="brand-title-row">
+            <span class="brand-name">CNML</span>
+            <span class="brand-tag">中文榜</span>
+            <span class="brand-sep">·</span>
+            <span class="brand-sub">智能体模型综合指数</span>
+          </div>
+          <p class="meta-line" id="metaLine">正在加载榜单数据...</p>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M9 15.5a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13Zm4.8-1.7 3.7 3.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="搜索模型或厂商 ( / )"
+            autocomplete="off"
+            spellcheck="false"
+          >
+          <button type="button" id="clearSearchBtn" class="clear-btn" hidden aria-label="清空搜索">×</button>
+        </div>
+
+        <div class="pill-group" role="group" aria-label="快速筛选">
+          <button type="button" class="pill-btn active" data-filter="all">全部 <span id="countAll">77</span></button>
+          <button type="button" class="pill-btn" data-filter="domestic">国产 <span id="countDomestic">26</span></button>
+          <button type="button" class="pill-btn" data-filter="Open Source">开源 <span id="countOss">29</span></button>
+          <button type="button" class="pill-btn" data-filter="Proprietary">闭源 <span id="countProp">48</span></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="cnml-card">
+      <div class="card-header">
+        <div class="card-title-group">
+          <h1 class="card-title">CNML 智能体综合指数</h1>
+          <span class="card-subtitle">Agent 真实任务盲测总榜</span>
+        </div>
+        <div class="mode-switch" role="group" aria-label="视图切换">
+          <button type="button" class="mode-btn active" data-mode="models">模型</button>
+          <button type="button" class="mode-btn" data-mode="labs">厂商</button>
+        </div>
+      </div>
+
+      <section class="highlights-grid" aria-label="榜单亮点模型">
+        <article class="highlight-card hl-frontier">
+          <div class="hl-label">前沿最强 · FRONTIER</div>
+          <div class="hl-model-row">
+            <img class="hl-logo" id="hlFrontierLogo" src="./assets/logos/anthropic.svg" alt="Anthropic">
+            <button type="button" class="hl-model-btn" id="hlFrontierBtn" data-rank="1">Claude Fable 5.2 (Max)</button>
+          </div>
+          <p class="hl-desc" id="hlFrontierDesc">综合指数 1,431，领先第 2 名 46 分。</p>
+        </article>
+
+        <article class="highlight-card hl-cn1">
+          <div class="hl-label">👑 国模第一 · CN #1</div>
+          <div class="hl-model-row">
+            <img class="hl-logo" id="hlCn1Logo" src="./assets/logos/deepseek.svg" alt="DeepSeek">
+            <button type="button" class="hl-model-btn" id="hlCn1Btn" data-rank="15">DeepSeek-V4.1-Flash-1214</button>
+          </div>
+          <p class="hl-desc" id="hlCn1Desc">指数 1,218 · 全球 Top 15 唯一国产 · 开源第一。</p>
+        </article>
+
+        <article class="highlight-card hl-daily">
+          <div class="hl-label">主力性价比 · DAILY DRIVER</div>
+          <div class="hl-model-row">
+            <img class="hl-logo" id="hlDailyLogo" src="./assets/logos/openai.svg" alt="OpenAI">
+            <button type="button" class="hl-model-btn" id="hlDailyBtn" data-rank="11">GPT-6.1 Terra (Max)</button>
+          </div>
+          <p class="hl-desc" id="hlDailyDesc">接近前沿性能，成本仅约 1/10。</p>
+        </article>
+
+        <article class="highlight-card hl-efficient">
+          <div class="hl-label">极致高效 · EFFICIENT</div>
+          <div class="hl-model-row">
+            <img class="hl-logo" id="hlEfficientLogo" src="./assets/logos/meta.svg" alt="Meta">
+            <button type="button" class="hl-model-btn" id="hlEfficientBtn" data-rank="31">Muse Ember 1.1 (Max)</button>
+          </div>
+          <p class="hl-desc" id="hlEfficientDesc">稳定可靠，成本仅约 1/100。</p>
+        </article>
+      </section>
+
+      <section class="chart-section" aria-label="Top 15 模型综合指数柱状图">
+        <div class="chart-canvas" id="topChart"></div>
+      </section>
+
+      <section class="table-section" aria-label="完整排名表">
+        <div class="table-toolbar" id="tableToolbar" hidden>
+          <span class="filter-status" id="filterStatus"></span>
+          <button type="button" class="reset-link" id="resetBtn">重置筛选与排序</button>
+        </div>
+
+        <div class="table-wrap">
+          <table class="cnml-table" id="cnmlTable">
+            <thead>
+              <tr>
+                <th class="col-model">模型排名 <span class="th-en">MODEL RANKING</span></th>
+                <th class="col-index">
+                  <button type="button" class="sort-th active" data-sort="index">
+                    CNML 指数 <span class="th-en">INDEX</span>
+                    <span class="sort-arrows" data-arrow="index">▾</span>
+                  </button>
+                </th>
+                <th class="col-cost">
+                  <button type="button" class="sort-th" data-sort="cost">
+                    单任务成本 <span class="th-en">P50</span>
+                    <span class="sort-arrows" data-arrow="cost">↕</span>
+                  </button>
+                </th>
+                <th class="col-time">
+                  <button type="button" class="sort-th" data-sort="time">
+                    单任务耗时 <span class="th-en">P50</span>
+                    <span class="sort-arrows" data-arrow="time">↕</span>
+                  </button>
+                </th>
+              </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+          </table>
+        </div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <p>未找到匹配的模型，请尝试修改搜索词或重置筛选。</p>
+          <button type="button" class="action-btn" id="emptyResetBtn">显示全部模型</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>CNML 智能体大模型综合榜 · 数据快照 2026-12-14 · 独立第三方技术整理与评测参考，各厂商图标及商标归原权利人所有</span>
+    </footer>
+  </div>
+
+  <!-- Model Detail Modal -->
+  <div class="modal-backdrop" id="modelModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalModelName">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div class="modal-title-row">
+          <img class="modal-logo" id="modalLogo" src="./assets/logos/anthropic.svg" alt="">
+          <div>
+            <h2 class="modal-model-name" id="modalModelName"></h2>
+            <p class="modal-org" id="modalOrg"></p>
+          </div>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="关闭详情">×</button>
+      </div>
+
+      <div class="modal-badges" id="modalBadges"></div>
+
+      <div class="modal-metrics">
+        <div class="modal-metric-box">
+          <span class="mm-label">CNML 综合指数</span>
+          <strong class="mm-val accent" id="modalIndex"></strong>
+          <span class="mm-sub" id="modalCi"></span>
+        </div>
+        <div class="modal-metric-box">
+          <span class="mm-label">单任务成本 (P50)</span>
+          <strong class="mm-val" id="modalCost"></strong>
+          <span class="mm-sub">中位任务费用</span>
+        </div>
+        <div class="modal-metric-box">
+          <span class="mm-label">单任务耗时 (P50)</span>
+          <strong class="mm-val" id="modalTime"></strong>
+          <span class="mm-sub">中位响应时长</span>
+        </div>
+      </div>
+
+      <div class="modal-benchmarks" id="modalBenchmarks" hidden></div>
+
+      <div class="modal-foot">
+        <span class="modal-gap" id="modalGap"></span>
+        <button type="button" class="copy-model-btn" id="modalCopyBtn">复制模型名称</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="chart-tooltip" id="chartTooltip" hidden></div>
+  <button type="button" id="backToTop" class="back-to-top" hidden>↑ 顶部</button>
+
+  <script src="./data/leaderboard-data.js"></script>
+  <script src="./assets/logos-data.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

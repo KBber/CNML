@@ -1,0 +1,78 @@
+﻿rank,model,organization,license,index,ci_95,cost_per_task_p50,time_per_task_p50,preliminary,estimated
+1,Claude Fable 5.2 (Max),Anthropic,Proprietary,1431,1398-1463,$10.99,24.8 min,False,False
+2,GPT-6.3 Astra (Max),OpenAI,Proprietary,1385,1344-1427,$4.00,N/A,False,False
+3,Claude Opus 5.5 (Max),Anthropic,Proprietary,1361,1333-1389,$7.93,20.9 min,False,False
+4,Gemini 4 Neon (xHigh),Google,Proprietary,1318,1300-1337,$2.56,10.1 min,False,False
+5,Gemini 4 Carbon (High),Google,Proprietary,1309,1300-1317,$2.23,12.6 min,False,False
+6,Claude Opus 5.5 (High),Anthropic,Proprietary,1283,1268-1298,$2.38,5 min,False,False
+7,Claude Fable 5.1 (Max),Anthropic,Proprietary,1278,1247-1309,$9.13,13.2 min,False,False
+8,Claude Sonnet 5.5 (Max),Anthropic,Proprietary,1276,1236-1317,$4.91,22.7 min,False,False
+9,Gemini 4 Hydrogen (xHigh),Google,Proprietary,1266,1250-1282,$1.52,6.9 min,False,False
+10,GPT-6 Astra (Max),OpenAI,Proprietary,1261,1233-1289,$6.72,13.3 min,False,False
+11,GPT-6.1 Terra (Max),OpenAI,Proprietary,1237,1224-1250,$0.97,11.3 min,False,False
+12,GPT-6.1 Sol (Max),OpenAI,Proprietary,1236,1222-1250,$1.16,12 min,False,False
+13,GPT-6.2 Astra (Max),OpenAI,Proprietary,1231,1204-1259,$3.60,12.6 min,False,False
+14,Gemini 4 Argon (High),Google,Proprietary,1227,1214-1240,$1.23,8.9 min,False,False
+15,DeepSeek-V4.1-Flash-1214,DeepSeek,Open Source,1218,1198-1238,N/A,N/A,False,True
+16,Claude Sonnet 5.5 (High),Anthropic,Proprietary,1212,1184-1241,$1.01,3 min,False,False
+17,Muse Wonder Full (Max),Meta,Proprietary,1197,1186-1209,N/A,13 min,False,False
+18,Claude Opus 5 (Max),Anthropic,Proprietary,1197,1175-1218,$6.68,14.1 min,False,False
+19,GPT-6.1 Sol (Medium),OpenAI,Proprietary,1196,1184-1209,$0.45,3.3 min,False,False
+20,MiniMax-M4,MiniMax,Open Source,1187,1157-1216,$0.67,11 min,False,False
+21,GPT-6 Sol (Max),OpenAI,Proprietary,1183,1161-1205,$2.02,7.2 min,False,False
+22,Claude Fable 5 (High),Anthropic,Proprietary,1174,1157-1190,$4.59,5.3 min,False,False
+23,GPT-6.2 Sol (Max),OpenAI,Proprietary,1168,1131-1206,$1.06,8.6 min,False,False
+24,GPT-6.1 Terra (Medium),OpenAI,Proprietary,1158,1151-1165,$0.18,1.9 min,False,False
+25,Hy4,Tencent,Open Source,1157,1145-1169,$0.57,17 min,False,False
+26,Qwen4-Max (xHigh),Alibaba,Proprietary,1155,1138-1172,$1.91,19.1 min,False,False
+27,Kimi K3.1 Pro (Max),Moonshot AI,Open Source,1155,1141-1169,$1.51,9.1 min,False,False
+28,GPT-5.6 Sol (xHigh),OpenAI,Proprietary,1143,1126-1160,$2.04,4.5 min,False,False
+29,Gemini 3.8 Flash (High),Google,Proprietary,1125,1112-1137,$0.87,9 min,False,False
+30,Grok 4.7 (xHigh),xAI,Proprietary,1122,1101-1143,$3.44,17.5 min,False,False
+31,Muse Ember 1.1 (Max),Meta,Proprietary,1118,1087-1149,$0.03,1.5 min,False,False
+32,Muse Wonder (Max),Meta,Proprietary,1117,1101-1133,$1.84,5 min,False,False
+33,Claude Sonnet 5 (High),Anthropic,Proprietary,1114,1096-1132,$1.44,5.3 min,False,False
+34,Muse Spark 1.3 (Max),Meta,Proprietary,1112,1099-1126,$0.63,5.1 min,False,False
+35,GLM-5.4 (Max),Zhipu AI,Proprietary,1107,1079-1135,$1.00,7.7 min,False,False
+36,Kimi K3 (Max),Moonshot AI,Open Source,1106,1096-1116,$1.36,13.6 min,False,False
+37,Grok 4.6 (xHigh),xAI,Proprietary,1103,1084-1122,$2.00,9.3 min,False,False
+38,MiMo-V2.6-Pro,Xiaomi,Open Source,1101,1093-1110,$0.17,18.3 min,False,False
+39,Inkling 2 Small,Thinking Machines,Open Source,1100,1091-1109,$0.25,10.2 min,True,False
+40,GLM-5.3 (Max),Zhipu AI,Open Source,1098,1083-1112,$1.28,15.6 min,False,False
+41,Claude Haiku 5.5 (High),Anthropic,Proprietary,1097,1084-1111,$0.15,2.3 min,False,False
+42,DeepSeek-V4.1-Flash-20261017 (Max),DeepSeek,Open Source,1097,1092-1102,$0.17,8.6 min,False,False
+43,GPT-6 Luna (Max),OpenAI,Proprietary,1096,1091-1101,$0.10,6.2 min,False,False
+44,Qwen3.8-Max,Alibaba,Proprietary,1091,1081-1102,$1.62,16.9 min,False,False
+45,Muse Ember (Max),Meta,Proprietary,1089,1084-1094,$0.02,39 s,False,False
+46,GLM-5.2 (Max),Zhipu AI,Open Source,1086,1073-1098,$1.20,14.1 min,False,False
+47,Qwen4-35B-A3B,Alibaba,Open Source,1085,1063-1106,$0.07,3.6 min,False,False
+48,MiMo-V2.6-Flash,Xiaomi,Open Source,1080,1072-1088,$0.07,17.9 min,False,False
+49,Gemini 3.7 Flash (High),Google,Proprietary,1073,1059-1088,$0.61,6 min,False,False
+50,"DeepSeek-V4-Pro (High, 20260813)",DeepSeek,Open Source,1072,1050-1094,N/A,N/A,False,False
+51,GPT-5.6 Terra (xHigh),OpenAI,Proprietary,1068,1056-1079,$0.72,3.1 min,False,False
+52,Ergo,Amazon,Open Source,1061,1032-1090,$0.31,2.1 min,False,False
+53,GPT-6 Luna (Medium),OpenAI,Proprietary,1058,1053-1062,$0.03,1.7 min,False,False
+54,GLM-5.3-Flash,Zhipu AI,Open Source,1056,1044-1067,$0.19,9.1 min,False,False
+55,MiniMax-M3.1-Flash,MiniMax,Open Source,1044,1027-1061,$0.28,9.4 min,False,False
+56,Step 5 Preview,StepFun,Proprietary,1042,1021-1062,$0.79,13 min,False,False
+57,Qwen3.8-Flash-Next,Alibaba,Open Source,1037,1026-1048,$0.29,13.8 min,False,False
+58,Gemini 3.1 Pro Preview,Google,Proprietary,1036,1012-1060,$0.65,3 min,False,False
+59,Qwen3.8-27B,Alibaba,Open Source,1035,1021-1049,$0.51,8.7 min,False,False
+60,Inkling 2 Mini,Thinking Machines,Open Source,1029,997-1060,$0.13,6.2 min,False,False
+61,Mistral Large 4,Mistral,Open Source,1015,990-1040,$0.41,5.8 min,False,False
+62,GPT-6 Luna (Low),OpenAI,Proprietary,1009,1003-1016,$0.01,46 s,False,False
+63,Hy3,Tencent,Open Source,1000,983-1018,$0.07,3.7 min,False,False
+64,Qwen3.7-Max,Alibaba,Proprietary,990,970-1009,$0.41,2.4 min,False,False
+65,Beam 1.0 501B A23B,Reflection AI,Open Source,990,953-1026,N/A,1 min,False,False
+66,Muse Spark 1.1,Meta,Proprietary,986,977-995,$0.62,2 min,False,False
+67,Muse Spark 1.2 (xHigh),Meta,Proprietary,985,970-999,$0.59,2.3 min,False,False
+68,Qwen3.7-Plus,Alibaba,Proprietary,982,961-1003,$0.18,5.5 min,False,False
+69,MiMo-V2.5-Pro,Xiaomi,Open Source,967,953-980,$0.12,7.3 min,False,False
+70,MiniMax-M3,MiniMax,Open Source,964,947-980,$0.39,4 min,False,False
+71,Spark-X2.6,Synlan,Proprietary,943,931-954,$0.11,10.2 min,False,False
+72,Mistral Medium 3.5,Mistral,Open Source,939,914-964,$0.56,3.2 min,False,False
+73,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),NVIDIA,Open Source,896,887-905,N/A,3.1 min,False,False
+74,Nemotron 3 Ultra,NVIDIA,Open Source,870,827-912,$0.15,4.5 min,False,False
+75,Inkling-Small,Thinking Machines,Open Source,865,833-897,$0.18,2.8 min,False,False
+76,Inkling,Thinking Machines,Open Source,861,837-886,$0.37,2.1 min,False,False
+77,Solar Pro 4,Upstage,Proprietary,828,793-862,$0.06,3.2 min,False,False

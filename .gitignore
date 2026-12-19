@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+video/node_modules/
+
+# Generated / local-only bundles
+dist-modelscope/
+video/public/audio/*.wav
+video/out/preview-frames*/
+
+# Python & OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

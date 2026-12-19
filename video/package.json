@@ -1,0 +1,22 @@
+{
+  "name": "cnml-deepseek-promo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CNML DeepSeek-V4.1-Flash-1214 release promo video built with Remotion",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render src/index.ts DeepSeekV41Promo out/DeepSeek-V4.1-Flash-1214-CNML-Promo.mp4 --codec=h264 --crf=18"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.242",
+    "@remotion/transitions": "^4.0.242",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.242"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.12",
+    "typescript": "^5.7.2"
+  }
+}
